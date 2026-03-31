@@ -28,6 +28,7 @@ decisions were mine, even if I wasn't writing every line of code.
 
 - [Lovable](https://lovable.dev) — AI-assisted frontend builder
 - Deployed and hosted via Lovable
+- Claude to develop the prompts and content architecture
 
 ## What I'd do differently
 
